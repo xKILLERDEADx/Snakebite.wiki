@@ -15,15 +15,15 @@ Snakebite uses a **modular plugin architecture** where each security module is a
 ┌─────────────────────────────────────────┐
 │            Snakebite Core               │
 │                                         │
-│  ┌─────────┐  ┌─────────┐  ┌────────┐  │
-│  │  Recon   │  │ Inject  │  │  CMS   │  │
-│  │ Modules  │  │ Modules │  │ Modules│  │
-│  └─────────┘  └─────────┘  └────────┘  │
+│  ┌─────────┐  ┌─────────┐  ┌────────┐   │
+│  │  Recon  │  │ Inject  │  │  CMS   │   │
+│  │ Modules │  │ Modules │  │ Modules│   │
+│  └─────────┘  └─────────┘  └────────┘   │
 │                                         │
-│  ┌─────────┐  ┌─────────┐  ┌────────┐  │
-│  │  Cloud   │  │  Auth   │  │ Custom │  │
-│  │ Modules  │  │ Modules │  │ Plugins│  │
-│  └─────────┘  └─────────┘  └────────┘  │
+│  ┌─────────┐  ┌─────────┐  ┌────────┐   │
+│  │  Cloud  │  │  Auth   │  │ Custom │   │
+│  │ Modules │  │ Modules │  │ Plugins│   │
+│  └─────────┘  └─────────┘  └────────┘   │
 │                                         │
 └─────────────────────────────────────────┘
 ```
